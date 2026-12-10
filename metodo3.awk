@@ -9,7 +9,7 @@
         abrev = prim meio ult
         if (length(abrev) >= 3 && length(abrev) < tam && !usada[abrev]) {
             usada[abrev] = 1
-            print palavra "\t" abrev
+            print abrev "\t" palavra
         }
     }
 }
