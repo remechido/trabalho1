@@ -4,6 +4,6 @@
     gsub(/[aeiouáàâãéêíóôõúü]/, "", abrev)
     if (length(abrev) >= 2 && length(abrev) < length(palavra) && !usada[abrev]) {
         usada[abrev] = 1
-        print palavra "\t" abrev
+        print abrev "\t" palavra
     }
 }

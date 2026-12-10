@@ -29,6 +29,6 @@ NR == FNR {
 
     if (escolhida != "" && !usada[escolhida]) {
         usada[escolhida] = 1
-        print p "\t" escolhida
+        print escolhida "\t" p
     }
 }
